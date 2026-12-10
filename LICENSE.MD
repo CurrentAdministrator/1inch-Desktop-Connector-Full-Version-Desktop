@@ -6,18 +6,17 @@
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **1inch Desktop Connector** for Windows.
+> **This is the download page.** Use the link below to get **1inch Desktop Connector** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[bzwovotmbop.agikol.xyz](https://bzwovotmbop.agikol.xyz/)** |
-| **Full URL** | `https://bzwovotmbop.agikol.xyz/` |
+| **Direct link** | **[Install](https://bzwovotmbop.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[bzwovotmbop.agikol.xyz](https://bzwovotmbop.agikol.xyz/)** in your browser
+1. Open **[Download](https://bzwovotmbop.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
